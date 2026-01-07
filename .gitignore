@@ -1,0 +1,27 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# XAMPP / local server
+xampp/
+htdocs/
+
+# PHP
+/vendor/
+composer.lock
+
+# Logs
+*.log
+logs/
+
+# Environment variables
+.env
+.env.local
+
+# Cache
+cache/
+tmp/
+
+# IDE
+.vscode/
+.idea/

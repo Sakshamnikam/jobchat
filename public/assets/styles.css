@@ -1,0 +1,144 @@
+/* ===== Minimal, Light ===== */
+* { box-sizing: border-box; }
+body {
+  background: #fff;
+  color: #212529;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+.navbar {
+  background: #f8f9fa;
+  border-bottom: 1px solid #e9ecef;
+}
+.container { max-width: 1100px; }
+
+/* Panels */
+.panel {
+  border: 1px solid #e9ecef;
+  background: #fff;
+  border-radius: 10px;
+  padding: 16px;
+}
+.panel h5 {
+  font-size: 1rem;
+  margin: 0 0 12px;
+  color: #495057;
+  font-weight: 600;
+}
+
+/* Chat window occupies top half of viewport */
+#chat-window {
+  height: 50vh;            /* ← fits first half */
+  overflow-y: auto;
+  background: #f8f9fa;
+  border: 1px solid #e9ecef;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+/* Bubbles */
+.message {
+  max-width: 80%;
+  padding: 8px 10px;
+  border-radius: 10px;
+  margin: 6px 0;
+  line-height: 1.35;
+  font-size: 0.95rem;
+}
+.message.user { margin-left: auto; background: #d1e7dd; color: #0f5132; }
+.message.bot  { background: #e9ecef; color: #212529; }
+
+.options-wrap { margin-top: 6px; }
+
+/* Jobs list */
+.jobs-empty { color:#6c757d; font-size:0.95rem; }
+.job {
+  border: 1px solid #e9ecef;
+  border-left: 4px solid #0d6efd;
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-bottom: 10px;
+  background: #fff;
+}
+.job .title { font-weight: 600; }
+.job .meta { color:#6c757d; font-size: 0.92rem; }
+
+.badge-skill {
+  display: inline-block;
+  padding: 2px 6px;
+  border: 1px solid #ced4da;
+  border-radius: 6px;
+  background: #f8f9fa;
+  color: #495057;
+  margin: 2px 4px 0 0;
+  font-size: 0.82rem;
+}
+/* ==== Jobs grid: 1 col on mobile, 2 cols on ≥992px ==== */
+.jobs-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+@media (min-width: 992px) {
+  .jobs-grid { grid-template-columns: 1fr 1fr; }
+}
+
+/* ==== Minimal job card ==== */
+.job {
+  border: 1px solid #e9ecef;
+  border-radius: 12px;
+  padding: 12px;
+  background: #fff;
+}
+
+.job-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.job .title {
+  font-weight: 600;
+  font-size: 1rem;
+  margin: 0;
+}
+
+.job .meta {
+  color: #6c757d;
+  font-size: 0.92rem;
+  margin-top: 2px;
+}
+
+.job .desc {
+  margin: 8px 0 0;
+  font-size: 0.92rem;
+}
+
+/* skills as tiny, subtle chips */
+.badge-skill {
+  display: inline-block;
+  padding: 2px 8px;
+  border: 1px solid #e1e4e8;
+  border-radius: 999px;
+  background: #f8f9fa;
+  color: #495057;
+  margin: 6px 6px 0 0;
+  font-size: 0.8rem;
+}
+
+/* Apply button, minimal */
+.apply-btn.btn {
+  padding: 4px 10px;
+  font-size: 0.82rem;
+  border-radius: 999px;
+}
+
+.badge-pending {
+  display:inline-block; padding:2px 8px; border-radius:999px;
+  background:#fff3cd; color:#7a5d00; border:1px solid #ffe69c; font-size:0.75rem;
+}
+.badge-accepted {
+  display:inline-block; padding:2px 8px; border-radius:999px;
+  background:#26eb33; color: green; border:1px solid #bcd0c7; font-size:0.75rem;
+}
